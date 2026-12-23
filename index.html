@@ -1,33 +1,274 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b10"><title>GTA VI RADIO — Leonida Broadcast Network</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090912">
+<meta name="description" content="GTA VI fan hub by NIMANEOVA / NEOVA — map, discoveries, vehicles and radio.">
+<title>GTA VI</title>
 <style>
-:root{color-scheme:dark;--bg:#090b10;--panel:#11151d;--panel2:#171d27;--line:#252d39;--muted:#8993a3;--white:#f4f5f7;--pink:#f0529b;--cyan:#5ad8d0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 5%,#2b1830 0,transparent 34%),radial-gradient(ellipse at 10% 85%,#102b31 0,transparent 30%),var(--bg);color:var(--white);font:14px/1.5 Inter,Arial,sans-serif;min-height:100vh}.top{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 4vw;background:#090b10d9}.brand{display:flex;gap:12px;align-items:center}.mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--pink);color:var(--pink);font-weight:900;font-size:20px;transform:skew(-7deg)}.brand strong{letter-spacing:2px;font-size:16px}.brand strong span{color:var(--pink)}.brand small,.muted{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}.online{color:#8fe5b5;font-size:11px;letter-spacing:1.5px}.online:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#71e6a1;margin-right:8px;box-shadow:0 0 12px #71e6a1}.wrap{max-width:1440px;margin:auto;padding:35px 4vw 24px}.intro{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.eyebrow{color:var(--cyan);font-size:10px;letter-spacing:2.5px}.intro h1{font-size:clamp(34px,5vw,62px);line-height:.98;letter-spacing:-2px;margin:12px 0}.intro h1 em{font-style:normal;color:var(--pink)}.intro p{color:var(--muted);margin:12px 0 0}.stamp{border:1px solid var(--line);padding:16px 20px;color:var(--pink);letter-spacing:2px;font-weight:bold;text-align:center}.grid{display:grid;grid-template-columns:290px minmax(0,1fr);gap:20px}.panel{background:#10141ceF;border:1px solid var(--line);border-radius:13px;overflow:hidden}.side{padding:18px}.sidehead{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:14px}.station{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:transparent;border:1px solid transparent;color:inherit;padding:12px 10px;border-radius:8px;cursor:pointer;margin:3px 0}.station:hover{background:#ffffff08}.station.active{background:#f0529b12;border-color:#f0529b66}.sig{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--c);color:var(--c);font-weight:800}.stname{font-weight:700}.genre{font-size:11px;color:var(--muted)}.num{color:#626d7d;font-size:10px}.main{min-width:0}.banner{position:relative;overflow:hidden;border-radius:13px;padding:27px 30px;background:linear-gradient(105deg,#231927,#161c2b 62%,#122b32);border:1px solid #ffffff20;min-height:180px;display:flex;justify-content:space-between;align-items:center}.banner:after{content:'VI';position:absolute;right:13%;top:-65px;font-size:240px;font-weight:1000;color:#ffffff08;transform:skew(-12deg);pointer-events:none}.banner h2{font-size:clamp(28px,4vw,46px);margin:9px 0 4px;letter-spacing:-1px}.banner p{color:#c3c4ce;margin:0 0 15px}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid #ffffff30;padding:5px 9px;border-radius:3px;font-size:9px;letter-spacing:1px;color:#d4d7df}.freq{font-size:clamp(28px,4vw,52px);font-weight:800;color:var(--pink);z-index:1}.freq small{font-size:13px;color:#ddd;letter-spacing:2px}.lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.82fr);gap:18px;margin-top:18px}.player,.tracks{padding:20px}.sectionline{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:17px}.art{height:180px;border-radius:9px;background:linear-gradient(135deg,#40203f,#172c3c 60%,#12201f);display:grid;place-items:center;position:relative;overflow:hidden;margin-bottom:18px}.art:before,.art:after{content:'';position:absolute;border:1px solid #ffffff24;border-radius:50%;width:210px;height:210px}.art:after{width:150px;height:150px}.artlogo{font-size:52px;font-weight:1000;letter-spacing:-4px;color:#ffffffdc;text-shadow:0 0 28px #f0529b;z-index:1}.tracktitle{font-size:20px;font-weight:800}.artist{color:var(--muted);font-size:12px;margin-top:3px}.time{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin-top:20px}.seek{width:100%;accent-color:var(--pink);cursor:pointer;margin:8px 0}.controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:12px}.controls button,.util button{background:transparent;color:var(--white);border:0;cursor:pointer;font-size:20px}.controls .play{width:48px;height:48px;border-radius:50%;background:var(--pink);color:#160c13;font-size:19px;font-weight:bold}.util{display:flex;justify-content:space-between;align-items:center;margin-top:15px;color:var(--muted);font-size:11px}.util button{font-size:12px;border:1px solid var(--line);padding:8px 10px;border-radius:5px}.list{overflow:auto;max-height:390px}.trackrow{display:flex;align-items:center;gap:10px;padding:12px 9px;border-bottom:1px solid #ffffff0d;cursor:pointer;border-radius:6px}.trackrow:hover{background:#ffffff08}.trackrow.active{background:#f0529b12}.trackrow .idx{color:#657082;font-size:10px;width:20px}.trackrow .meta{flex:1;min-width:0}.trackrow b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.trackrow small{color:var(--muted);font-size:10px}.playing{font-size:9px;color:var(--pink);letter-spacing:1px}.foot{display:flex;justify-content:space-between;color:#697383;font-size:9px;letter-spacing:1.4px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.empty{color:var(--muted);font-size:12px;padding:18px 4px;line-height:1.7}.load{display:inline-block;background:#202936;border:1px solid #3b4656;border-radius:5px;color:white;padding:8px 10px;cursor:pointer;font-size:11px}.load:hover{border-color:var(--pink)}input[type=file]{display:none} @media(max-width:850px){.grid{grid-template-columns:1fr}.side{order:2}.lower{grid-template-columns:1fr}.intro{align-items:start}.stamp{display:none}.station-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.top{padding:0 18px}.wrap{padding:25px 14px}.intro h1{font-size:38px}.banner{padding:20px;min-height:160px}.freq{font-size:26px}.station-list{grid-template-columns:1fr}.foot{gap:10px;flex-direction:column}}
-</style></head>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#080811;--panel:rgba(13,13,24,.82);--line:rgba(255,255,255,.13);--muted:#a9a7b9;--pink:#ff4d9d;--cyan:#68e8f4;--orange:#ffad64;--r:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:#f7f5fb;font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:-25px;background:linear-gradient(180deg,rgba(6,6,14,.62),rgba(7,7,15,.88) 65%,#080811),url('assets/vice-city-sunset.png') center/cover;filter:blur(7px);transform:scale(1.04);z-index:-2}body:after{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 80% 10%,#ff4d9d18,transparent 35%),radial-gradient(ellipse at 10% 70%,#68e8f415,transparent 30%);z-index:-1;pointer-events:none}
+a{color:inherit;text-decoration:none}button,select{font:inherit}button{cursor:pointer}.top{position:sticky;top:0;z-index:40;background:#090912c9;backdrop-filter:blur(24px);border-bottom:1px solid var(--line)}.navwrap{max-width:1280px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:25px}.wordmark{font:900 15px Arial,sans-serif;letter-spacing:2px;color:#fff;white-space:nowrap}.wordmark em{font-style:normal;color:var(--pink)}.nav{display:flex;gap:20px;align-items:center;flex:1;overflow:auto;scrollbar-width:none}.nav a{font-size:12px;color:#cbc8d4;white-space:nowrap;transition:.2s}.nav a:hover{color:var(--cyan)}.lang{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:7px 10px;background:#ffffff09;white-space:nowrap}.lang span{font-size:10px;color:var(--muted)}.lang select{background:#151321;color:#fff;border:0;outline:0;font-size:12px}.lang option{color:#111}
+main{max-width:1280px;margin:auto;padding:0 24px}.hero{min-height:690px;display:flex;align-items:center;position:relative;padding:70px 0}.hero-copy{max-width:650px;position:relative;z-index:1}.overline{font-size:11px;letter-spacing:3px;color:var(--cyan);font-weight:800}.hero h1{font-size:clamp(42px,7vw,86px);line-height:1.04;letter-spacing:-3px;margin:17px 0 15px;font-weight:900}.hero h1 span{display:block;color:var(--pink);text-shadow:0 0 32px #ff4d9d55}.hero h1 .hero-line{color:#f7f5fb;text-shadow:none}.hero p{color:#d5d0df;line-height:2.1;max-width:580px;font-size:14px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);padding:11px 18px;border-radius:12px;font-size:12px;font-weight:800;background:#ffffff0b;transition:.2s}.btn.hot{border:0;background:linear-gradient(110deg,#ff4d9d,#9c5bff);box-shadow:0 9px 28px #ff4d9d2c}.btn:hover{transform:translateY(-3px)}.hero-meta{display:flex;gap:24px;margin-top:38px;flex-wrap:wrap}.metric b{display:block;font:800 21px Arial;color:white}.metric small{font-size:10px;color:var(--muted)}.hero-art{position:absolute;inset:50px 38% 30px 0;border-radius:30px;overflow:hidden;opacity:.86;mask-image:linear-gradient(90deg,transparent 0%,#000 26%,#000 76%,transparent 100%);pointer-events:none}.hero-art img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(1.08);mix-blend-mode:screen}
+section{padding:58px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}.eyebrow{font-size:10px;color:var(--pink);font-weight:900;letter-spacing:2px}.head h2{font-size:clamp(26px,4vw,39px);margin:5px 0 0}.head p{font-size:12px;line-height:1.9;color:var(--muted);max-width:450px;margin:0}.glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(20px);box-shadow:0 22px 65px #0004}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.feature{grid-column:span 6;padding:25px;min-height:205px;position:relative;overflow:hidden}.feature:after{content:"";position:absolute;left:-50px;bottom:-80px;width:180px;height:180px;border-radius:50%;background:var(--glow);filter:blur(85px);opacity:.28}.feature h3{font-size:22px;margin:12px 0 8px}.feature p{font-size:12px;color:var(--muted);line-height:2;max-width:470px}.pill{display:inline-flex;border:1px solid var(--line);border-radius:50px;padding:5px 10px;color:var(--cyan);font-size:10px;background:#ffffff09}
+.people{grid-column:span 6;overflow:hidden;display:grid;grid-template-columns:42% 1fr;min-height:225px}.people img{width:100%;height:100%;object-fit:cover;min-height:225px}.people .bio{padding:22px}.bio h3{margin:9px 0 4px;font-size:22px}.bio p{color:var(--muted);font-size:12px;line-height:2}
+/* RADIO — GTA-inspired horizontal station selector */
+.radio-shell{padding:22px;display:grid;grid-template-columns:1fr;gap:18px}
+.radio-main{min-width:0}
+.radio-selector{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:12px;align-items:center}
+.station-arrow{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff3a;background:#ffffff10;color:#fff;font-size:23px;display:grid;place-items:center;transition:.2s}
+.station-arrow:hover{background:#ff4d9d2b;border-color:var(--pink);transform:scale(1.05)}
+.stations{display:flex;gap:13px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-inline:calc(50% - 75px);padding:5px max(3px,calc(50% - 75px)) 12px;touch-action:pan-y;cursor:grab;overscroll-behavior-inline:contain}
+.stations::-webkit-scrollbar{display:none}.stations.dragging{cursor:grabbing}
+.station{flex:0 0 clamp(104px,15vw,150px);aspect-ratio:1/1;position:relative;border:2px solid #ffffff20;border-radius:4px;overflow:hidden;background:#0b0b13;cursor:pointer;transition:.2s;text-align:left;direction:ltr;padding:0;color:white;scroll-snap-align:center}
+.station img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.76);transition:.2s}
+.station b{position:absolute;left:0;right:0;bottom:0;padding:20px 6px 8px;background:linear-gradient(0deg,#05050be8,transparent);font:900 10px Arial;letter-spacing:.8px;text-align:center}
+.station.active{border-color:#f6e8a4;box-shadow:0 0 0 1px #f6e8a4,0 0 22px #ffe9a955;transform:translateY(-2px)}
+.station.active img,.station:hover img{filter:brightness(1)}
+.radio-meta{text-align:center;direction:ltr;margin:4px auto 0;max-width:650px}
+.radio-meta .radio-logo{font:900 11px Arial;letter-spacing:4px;color:var(--cyan)}
+.radio-meta .radio-title{font:900 clamp(22px,3vw,34px) Arial;letter-spacing:1px;margin:9px 0 4px;color:#fff}
+.radio-meta .radio-genre{font:11px Arial;color:#bdb6c8;letter-spacing:1.6px}
+.radio-meta .nowplaying{font:13px Arial;color:#fff;margin-top:12px}
+.radio-meta .nowplaying small{display:block;color:#b8b2c2;margin-top:5px}
+.radio-progress{max-width:650px;margin:17px auto 0;display:grid;grid-template-columns:42px 1fr 42px;align-items:center;gap:10px;direction:ltr;font:10px Arial;color:#b9b3c2}
+.radio-progress input{width:100%;accent-color:var(--pink);cursor:pointer}
+.radio-bottom{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:14px;direction:ltr}
+.radio-control{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff35;background:#ffffff12;color:white;font-size:16px;display:grid;place-items:center;transition:.2s}
+.radio-control:hover,.radio-control.active{border-color:var(--pink);color:#fff;background:#ff4d9d24}
+.radio-control.play{width:52px;height:52px;background:var(--pink);border:0;box-shadow:0 0 24px #ff4d9d55;font-size:19px}
+.volume-control{display:flex;align-items:center;gap:9px;margin-left:12px;color:#ddd;font:18px Arial}
+.volume-control input{width:105px;accent-color:var(--cyan);cursor:pointer}
+.playlist{max-width:850px;margin:20px auto 0;border-top:1px solid var(--line);padding-top:14px}
+.playlist h4{margin:0 0 10px;font:800 10px Arial;letter-spacing:2px;color:var(--cyan);text-align:left;direction:ltr}
+.tracklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-height:190px;overflow:auto}
+.track{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid transparent;border-radius:8px;background:#ffffff08;font:11px Arial;cursor:pointer;color:#eee;text-align:left;direction:ltr}
+.track.active{background:#ff4d9d1c;border-color:#ff4d9d77;color:#fff}
+.track small{color:var(--muted);white-space:nowrap}
+.station-guide{max-width:850px;margin:12px auto 0;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#ffffff06;color:var(--muted);font-size:10px;line-height:2}.station-guide b{color:#fff}.audio-note{font-size:10px;line-height:1.9;color:var(--muted);margin:14px auto 0;max-width:850px;text-align:center}
+@media(max-width:600px){.radio-shell{padding:12px}.radio-selector{grid-template-columns:34px minmax(0,1fr) 34px;gap:6px}.station-arrow{width:34px;height:34px}.station{flex-basis:104px}.tracklist{grid-template-columns:1fr}.volume-control{margin-left:2px}.volume-control input{width:85px}}
+
+/* MAP */
+.map-layout{display:grid;grid-template-columns:1.4fr .8fr;gap:16px}.map-poster{padding:10px;overflow:hidden;min-height:350px;display:flex;align-items:center;justify-content:center;background:#10121a}.map-poster img{width:100%;height:100%;max-height:540px;object-fit:contain;border-radius:12px}.map-side{padding:20px}.search{width:100%;border:1px solid var(--line);background:#ffffff09;color:white;border-radius:11px;padding:11px 13px;outline:0;margin:10px 0 13px}.map-list{display:grid;gap:8px;max-height:365px;overflow:auto}.map-item{border:1px solid var(--line);border-radius:11px;padding:11px;background:#ffffff08;text-align:right;color:white;cursor:pointer}.map-item b{display:block;font-size:12px}.map-item small{font-size:10px;color:var(--muted)}.map-item.active{border-color:var(--cyan);background:#68e8f410}.map-detail{padding:14px;margin-top:12px;background:#68e8f40b;border:1px solid #68e8f422;border-radius:12px;font-size:11px;line-height:1.9;color:#ddd}.map-disclaimer{font-size:10px;line-height:1.8;color:var(--muted);margin-top:12px}
+/* discoveries and garage */
+.discovery{grid-column:span 4;padding:20px;min-height:175px}.discovery .ico{font-size:24px}.discovery h3{font-size:16px;margin:10px 0 5px}.discovery p{font-size:11px;color:var(--muted);line-height:1.9}.discovery .status{font-size:9px;color:var(--orange)}.car{grid-column:span 4;overflow:hidden}.car-art{height:170px;position:relative;background:#111}.car-art img{width:100%;height:100%;object-fit:cover;filter:brightness(.8)}.car-art span{position:absolute;top:12px;right:12px}.car-info{padding:17px}.car-info h3{margin:0 0 6px;font-size:16px}.car-info p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}.car-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.note{padding:16px 18px;border-right:3px solid var(--orange);border-radius:12px;background:#ffad6410;color:#e9dfd4;font-size:11px;line-height:2;margin-top:20px}
+footer{border-top:1px solid var(--line);margin-top:45px;padding:30px 20px;text-align:center;color:var(--muted);font-size:10px}.footmark{font:900 15px Arial;letter-spacing:2px;color:white;margin-bottom:8px}
+/* Intro loading */
+.intro{position:fixed;inset:0;z-index:100;background:#05050b;display:grid;place-items:center;transition:opacity .8s,visibility .8s}.intro.hide{opacity:0;visibility:hidden;pointer-events:none}.intro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.72}.intro:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#05050bf2,transparent 60%),linear-gradient(90deg,#05050b88,transparent)}.intro-ui{position:relative;z-index:1;text-align:center;width:min(520px,88vw)}.intro-ui .loading-label{font:900 12px Arial;letter-spacing:5px}.loadbar{height:3px;background:#ffffff28;margin:22px 0;overflow:hidden}.loadbar i{display:block;height:100%;width:0;background:var(--pink);animation:load 2.8s ease forwards}@keyframes load{to{width:100%}}.intro-ui button{border:1px solid #ffffff55;background:#090912aa;color:white;padding:9px 22px;border-radius:9px;font-size:11px}
+[dir=ltr] .head,[dir=ltr] .map-item{text-align:left}[dir=ltr] .navwrap{direction:ltr}[dir=ltr] .note{border-right:0;border-left:3px solid var(--orange)}
+@media(max-width:900px){.navwrap{flex-wrap:wrap;gap:12px}.nav{order:3;flex-basis:100%;padding:4px 0}.lang{margin-inline-start:auto}.hero-art{inset:60px 28% 30px 0;opacity:.55}.radio-shell{grid-template-columns:1fr}.map-layout{grid-template-columns:1fr}.map-side{order:2}.map-poster{min-height:280px}.people{grid-column:span 12}}
+@media(max-width:600px){main{padding:0 14px}.navwrap{padding:10px 14px}.hero{min-height:590px;padding:60px 0}.hero-art{inset:130px 0 0 0;opacity:.25;mask-image:linear-gradient(180deg,transparent,#000 25%,#000 80%,transparent)}.hero h1{font-size:48px;letter-spacing:-2px}.hero p{font-size:12px}.head{display:block}.head p{margin-top:10px}.feature,.discovery,.car{grid-column:span 12}.people{grid-template-columns:38% 1fr}.people .bio{padding:15px}.people img{min-height:200px}.radio-shell{padding:10px}.radio-display{min-height:275px}.stations{max-height:none}.map-poster{min-height:220px}.hero-meta{gap:17px}}
+.creator-credit{margin-top:13px;color:var(--muted);font-size:12px}.creator-credit strong{color:#fff;letter-spacing:1px}.creator-credit a{color:var(--pink)}
+</style>
+</head>
 <body>
-<header class="top"><div class="brand"><div class="mark">VI</div><div><strong>GTA VI <span>RADIO</span></strong><small>LEONIDA BROADCAST NETWORK</small></div></div><div class="online">SYSTEM ONLINE</div></header>
-<div class="wrap"><section class="intro"><div><div class="eyebrow">LEONIDA AIRWAVES / 01</div><h1>THE CITY NEVER<br><em>STOPS PLAYING.</em></h1><p>Pick a frequency. Find your sound. Welcome to the Leonida airwaves.</p></div><div class="stamp">LIVE FROM<br>VICE CITY</div></section>
-<div class="grid"><aside class="panel side"><div class="sidehead"><span>FREQUENCIES</span><span>06 STATIONS</span></div><div id="stations" class="station-list"></div></aside><main class="main"><section id="banner" class="banner"><div><div class="eyebrow" id="freqLabel">CURRENT FREQUENCY / 99.1</div><h2 id="stationName">COCOTEO FM</h2><p id="desc">The sound of the coast.</p><div class="tags"><span class="tag" id="genre">LATIN</span><span class="tag" id="hosts">HOSTED BY EL MARTILLO & LA GATA</span></div></div><div class="freq" id="frequency">99.1<small> FM</small></div></section>
-<div class="lower"><section class="panel player"><div class="sectionline"><span>NOW PLAYING</span><span id="status">LOCAL AUDIO DECK</span></div><div class="art"><div class="artlogo" id="artlogo">VI</div></div><div class="tracktitle" id="title">No track loaded</div><div class="artist" id="artist">Add audio files you are licensed to use.</div><div class="time"><span id="elapsed">0:00</span><span id="duration">0:00</span></div><input id="seek" class="seek" type="range" min="0" max="1000" value="0"><div class="controls"><button id="prev" title="Previous">|◀</button><button class="play" id="play" title="Play">▶</button><button id="next" title="Next">▶|</button></div><div class="util"><span>PLAYBACK CONTROLS</span><label class="load">＋ LOAD YOUR MUSIC<input id="files" type="file" accept="audio/*" multiple></label></div></section>
-<section class="panel tracks"><div class="sectionline"><span>STATION TRACKLIST</span><span id="count">0 TRACKS</span></div><div id="tracklist" class="list"><div class="empty">Your tracklist will appear here after you load local audio files. Audio is played in your browser and is not uploaded.</div></div></section></div></main></div>
-<footer class="foot"><span>GTA VI RADIO — FAN-MADE INTERFACE CONCEPT</span><span>NOT AFFILIATED WITH ROCKSTAR GAMES</span></footer></div>
+<div class="intro" id="intro"><img src="https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840" onerror="this.src='assets/vice-city-sunset.png'" alt="GTA VI cover artwork"><div class="intro-ui"><div class="loading-label">WELCOME TO LEONIDA</div><div class="loadbar"><i></i></div><button id="skipIntro">رد کردن / SKIP</button></div></div>
+<header class="top"><div class="navwrap"><a class="wordmark" href="#home">GTA VI</a><nav class="nav"><a href="#home" data-fa="خانه" data-en="HOME">خانه</a><a href="#world" data-fa="دنیای بازی" data-en="WORLD">دنیای بازی</a><a href="#characters" data-fa="شخصیت‌ها" data-en="CHARACTERS">شخصیت‌ها</a><a href="#map" data-fa="نقشه لئونیدا" data-en="MAP">نقشه لئونیدا</a><a href="#discoveries" data-fa="کشفیات مخفی" data-en="DISCOVERIES">کشفیات مخفی</a><a href="#garage" data-fa="گاراژ" data-en="GARAGE">گاراژ</a><a href="#radio" data-fa="رادیو" data-en="RADIO">رادیو</a></nav><div class="lang"><span data-fa="زبان" data-en="LANGUAGE">زبان</span><select id="language"><option value="fa">فارسی</option><option value="en">English</option></select></div></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-art"><img src="https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840" onerror="this.src='assets/vice-city-sunset.png'" alt="Official GTA VI cover art"></div><div class="hero-copy"><div class="overline" data-fa="به لئونیدا خوش آمدی" data-en="WELCOME TO LEONIDA">به لئونیدا خوش آمدی</div><h1><span class="hero-line" data-fa="وایس سیتی،" data-en="VICE CITY,">وایس سیتی،</span><span class="hero-accent" data-fa="سمت تاریک آفتاب" data-en="THE DARK SIDE OF SUNSHINE">سمت تاریک آفتاب</span></h1><p data-fa="یک پایگاه طرفداری برای گشت‌وگذار در دنیای GTA VI؛ از خیابان‌های وایس سیتی تا جاده‌های دورافتاده لئونیدا. نقشه، شخصیت‌ها، ماشین‌ها، کشفیات و رادیوی ماشینت همین‌جاست." data-en="A fan-made field guide to GTA VI. Explore Vice City and the wider state of Leonida through the map, characters, vehicles, discoveries and in-car radio.">یک پایگاه طرفداری برای گشت‌وگذار در دنیای GTA VI؛ از خیابان‌های وایس سیتی تا جاده‌های دورافتاده لئونیدا. نقشه، شخصیت‌ها، ماشین‌ها، کشفیات و رادیوی ماشینت همین‌جاست.</p><div class="actions"><a class="btn hot" href="#map" data-fa="باز کردن نقشه لئونیدا" data-en="OPEN LEONIDA MAP">باز کردن نقشه لئونیدا</a><a class="btn" href="#radio" data-fa="رفتن به رادیو" data-en="TUNE IN TO RADIO">رفتن به رادیو</a></div><div class="hero-meta"><div class="metric"><b>LEONIDA</b><small data-fa="ایالت بازی" data-en="THE STATE">ایالت بازی</small></div><div class="metric"><b>VICE CITY</b><small data-fa="شهر اصلی" data-en="THE CITY">شهر اصلی</small></div><div class="metric"><b>VCRR</b><small data-fa="ایستگاه پیش‌فرض رادیو" data-en="DEFAULT RADIO STATION">ایستگاه پیش‌فرض رادیو</small></div></div></div></section>
+<section id="world"><div class="head"><div><div class="eyebrow" data-fa="دنیای بازی" data-en="THE WORLD">دنیای بازی</div><h2 data-fa="لئونیدا را کشف کن" data-en="EXPLORE LEONIDA">لئونیدا را کشف کن</h2></div><p data-fa="از شهر ساحلی و نورهای نئونی تا تالاب‌ها، جزیره‌ها و جاده‌های طولانی؛ اینجا فقط یک شهر نیست." data-en="From neon-lit streets and coastal districts to wetlands, islands and long open roads — this is more than one city.">از شهر ساحلی و نورهای نئونی تا تالاب‌ها، جزیره‌ها و جاده‌های طولانی؛ اینجا فقط یک شهر نیست.</p></div><div class="grid"><article class="glass feature" style="--glow:#ff4d9d"><span class="pill">VICE CITY</span><h3 data-fa="شهر همیشه بیدار" data-en="THE CITY THAT NEVER SLEEPS">شهر همیشه بیدار</h3><p data-fa="ساحل، محله‌های شهری، کلوب‌ها، بزرگراه‌ها و زندگی شبانه؛ وایس سیتی پر از تضاد و داستان است." data-en="Beaches, neighborhoods, clubs, highways and nightlife. Vice City is full of contrast and stories.">ساحل، محله‌های شهری، کلوب‌ها، بزرگراه‌ها و زندگی شبانه؛ وایس سیتی پر از تضاد و داستان است.</p></article><article class="glass feature" style="--glow:#68e8f4"><span class="pill">WILDERNESS</span><h3 data-fa="بیرون از محدوده شهر" data-en="BEYOND THE CITY LIMITS">بیرون از محدوده شهر</h3><p data-fa="تالاب‌ها، حیات‌وحش، شهرک‌های کوچک و جاده‌هایی که برای ماجراجویی ساخته شده‌اند." data-en="Wetlands, wildlife, small towns and roads made for getting lost.">تالاب‌ها، حیات‌وحش، شهرک‌های کوچک و جاده‌هایی که برای ماجراجویی ساخته شده‌اند.</p></article></div></section>
+<section id="characters"><div class="head"><div><div class="eyebrow" data-fa="شخصیت‌ها" data-en="THE PEOPLE">شخصیت‌ها</div><h2 data-fa="جیسون و لوسیا" data-en="JASON & LUCIA">جیسون و لوسیا</h2></div><p data-fa="دو شخصیت محوری داستان؛ اطلاعات تکمیلی را می‌توان با پیشروی در بازی به این پرونده‌ها اضافه کرد." data-en="The two central protagonists. More details can be added to these profiles as you explore the story.">دو شخصیت محوری داستان؛ اطلاعات تکمیلی را می‌توان با پیشروی در بازی به این پرونده‌ها اضافه کرد.</p></div><div class="grid"><article class="glass people"><img src="assets/vice-city-sunset.png" alt="Lucia artwork placeholder"><div class="bio"><span class="pill">PROTAGONIST</span><h3>لوسیا کامینوس</h3><p data-fa="یکی از دو شخصیت اصلی؛ با گذشته‌ای پیچیده و آینده‌ای گره‌خورده به جیسون." data-en="One of the two protagonists, with a complicated past and a future tied to Jason.">یکی از دو شخصیت اصلی؛ با گذشته‌ای پیچیده و آینده‌ای گره‌خورده به جیسون.</p></div></article><article class="glass people"><img src="assets/radio-vcrr.jpg" alt="Jason artwork placeholder"><div class="bio"><span class="pill">PROTAGONIST</span><h3>جیسون دووال</h3><p data-fa="شخصیت اصلی دیگر داستان؛ همراه لوسیا در ماجراجویی پرخطرشان در لئونیدا." data-en="The other protagonist, alongside Lucia in their dangerous journey across Leonida.">شخصیت اصلی دیگر داستان؛ همراه لوسیا در ماجراجویی پرخطرشان در لئونیدا.</p></div></article></div></section>
+<section id="map"><div class="head"><div><div class="eyebrow" data-fa="نقشه تعاملی" data-en="INTERACTIVE MAP">نقشه تعاملی</div><h2 data-fa="نقشه رسمی لئونیدا" data-en="THE LEONIDA MAP">نقشه رسمی لئونیدا</h2></div><p data-fa="تصویر نقشه از مجموعه رسانه‌ای رسمی راک‌استار بارگذاری می‌شود. از فهرست کناری منطقه‌ها را انتخاب کن تا اطلاعاتشان نمایش داده شود." data-en="The map image is sourced from Rockstar's official media library. Select an area from the list to view its profile.">تصویر نقشه از مجموعه رسانه‌ای رسمی راک‌استار بارگذاری می‌شود. از فهرست کناری منطقه‌ها را انتخاب کن تا اطلاعاتشان نمایش داده شود.</p></div><div class="map-layout"><div class="glass map-poster"><img src="https://www.rockstargames.com/VI/_next/static/media/Leonida_Map_Poster.08ir77j-.26ny.jpg?akim=1&imdensity=1&imwidth=3840" onerror="this.onerror=null;this.src='assets/vice-city-sunset.png'" alt="نقشه رسمی لئونیدا"></div><aside class="glass map-side"><b data-fa="مناطق قابل بررسی" data-en="AREAS TO EXPLORE">مناطق قابل بررسی</b><input class="search" id="mapSearch" placeholder="جست‌وجوی منطقه..." data-placeholder-fa="جست‌وجوی منطقه..." data-placeholder-en="Search locations..."><div class="map-list" id="mapList"></div><div class="map-detail" id="mapDetail">یک منطقه را انتخاب کن تا توضیحاتش اینجا نمایش داده شود.</div><div class="map-disclaimer" data-fa="نکته: این نسخه از نقشه رسمی به‌عنوان تصویر مرجع استفاده می‌کند؛ نشانگرهای مختصات دقیق و نقاط مخفی فقط پس از تطبیق با نقشه داخل بازی اضافه می‌شوند تا مکان اشتباه ثبت نشود." data-en="Note: the official map is used as a reference image. Exact pins and secret locations will only be added after in-game verification to avoid inaccurate markers.">نکته: این نسخه از نقشه رسمی به‌عنوان تصویر مرجع استفاده می‌کند؛ نشانگرهای مختصات دقیق و نقاط مخفی فقط پس از تطبیق با نقشه داخل بازی اضافه می‌شوند تا مکان اشتباه ثبت نشود.</div></aside></div></section>
+<section id="discoveries"><div class="head"><div><div class="eyebrow" data-fa="راهنمای اکتشاف" data-en="FIELD NOTES">راهنمای اکتشاف</div><h2 data-fa="کشفیات و رازهای لئونیدا" data-en="SECRETS & DISCOVERIES">کشفیات و رازهای لئونیدا</h2></div><p data-fa="به‌جای لوکیشن‌سازی الکی، این بخش را به دفتر ثبت سرنخ‌ها تبدیل کردم؛ هر کشف با وضعیت تأیید و توضیح قابل تکمیل است." data-en="Rather than inventing locations, this is a field-notes board. Each discovery can be expanded with verified details.">به‌جای لوکیشن‌سازی الکی، این بخش را به دفتر ثبت سرنخ‌ها تبدیل کردم؛ هر کشف با وضعیت تأیید و توضیح قابل تکمیل است.</p></div><div class="grid"><article class="glass discovery"><div class="ico">🗺️</div><h3 data-fa="نقاط دیدنی" data-en="LANDMARKS">نقاط دیدنی</h3><p data-fa="مکان‌های شاخص، منظره‌ها و نقاطی که ارزش گشت‌وگذار دارند." data-en="Notable places, scenic views and spots worth visiting.">مکان‌های شاخص، منظره‌ها و نقاطی که ارزش گشت‌وگذار دارند.</p><span class="status" data-fa="آماده ثبت مختصات" data-en="READY FOR VERIFIED PINS">آماده ثبت مختصات</span></article><article class="glass discovery"><div class="ico">🔎</div><h3 data-fa="ایستر اگ‌ها" data-en="EASTER EGGS">ایستر اگ‌ها</h3><p data-fa="ارجاع‌ها، پیام‌های پنهان، اتفاقات عجیب و رازهای محیطی." data-en="References, hidden messages, strange encounters and environmental secrets.">ارجاع‌ها، پیام‌های پنهان، اتفاقات عجیب و رازهای محیطی.</p><span class="status" data-fa="نیازمند تأیید داخل بازی" data-en="IN-GAME VERIFICATION NEEDED">نیازمند تأیید داخل بازی</span></article><article class="glass discovery"><div class="ico">💎</div><h3 data-fa="آیتم‌های کمیاب" data-en="RARE FINDS">آیتم‌های کمیاب</h3><p data-fa="وسایل، لباس‌ها، کلکسیونی‌ها و پاداش‌های قابل پیدا کردن." data-en="Items, outfits, collectibles and discoverable rewards.">وسایل، لباس‌ها، کلکسیونی‌ها و پاداش‌های قابل پیدا کردن.</p><span class="status" data-fa="آماده تکمیل راهنما" data-en="GUIDE TO BE EXPANDED">آماده تکمیل راهنما</span></article></div></section>
+<section id="garage"><div class="head"><div><div class="eyebrow" data-fa="گاراژ لئونیدا" data-en="LEONIDA GARAGE">گاراژ لئونیدا</div><h2 data-fa="ماشین‌های جذاب" data-en="THE GOOD RIDES">ماشین‌های جذاب</h2></div><p data-fa="چند وسیله نقلیه نام‌برده‌شده در محتوای رسمی بازی؛ تصاویر فعلی کارت‌های هنری جایگزین‌اند و بعداً با اسکرین‌شات دقیق هر ماشین عوض می‌شوند." data-en="A few vehicles named in official game materials. Current card art is illustrative and can be replaced with exact in-game screenshots.">چند وسیله نقلیه نام‌برده‌شده در محتوای رسمی بازی؛ تصاویر فعلی کارت‌های هنری جایگزین‌اند و بعداً با اسکرین‌شات دقیق هر ماشین عوض می‌شوند.</p></div><div class="grid"><article class="glass car"><div class="car-art"><img src="assets/radio-vcrr.jpg" alt="Sports car illustration"><span class="pill">SPORT</span></div><div class="car-info"><h3>’95 Grotti Cheetah</h3><p data-fa="خودروی اسپرت کلاسیک؛ در محتوای نسخه Ultimate Edition معرفی شده." data-en="A classic sports car featured in the Ultimate Edition materials.">خودروی اسپرت کلاسیک؛ در محتوای نسخه Ultimate Edition معرفی شده.</p><div class="car-meta"><span class="pill">GROTTI</span><span class="pill" data-fa="اسپرت" data-en="SPORT">اسپرت</span></div></div></article><article class="glass car"><div class="car-art"><img src="assets/radio-flash-fm.jpg" alt="Vintage car illustration"><span class="pill">CLASSIC</span></div><div class="car-info"><h3>’55 Vapid Stanier</h3><p data-fa="مدل کلاسیک معرفی‌شده در بسته Vintage Vice City." data-en="A classic model featured in the Vintage Vice City Pack.">مدل کلاسیک معرفی‌شده در بسته Vintage Vice City.</p><div class="car-meta"><span class="pill">VAPID</span><span class="pill" data-fa="کلاسیک" data-en="CLASSIC">کلاسیک</span></div></div></article><article class="glass car"><div class="car-art"><img src="assets/radio-v-rock.jpg" alt="Off-road buggy illustration"><span class="pill">OFF-ROAD</span></div><div class="car-info"><h3>’67 Vapid Dominator Buggy</h3><p data-fa="باگی معرفی‌شده در محتوای نسخه Ultimate Edition." data-en="A buggy featured in the Ultimate Edition content.">باگی معرفی‌شده در محتوای نسخه Ultimate Edition.</p><div class="car-meta"><span class="pill">VAPID</span><span class="pill">BUGGY</span></div></div></article><article class="glass car"><div class="car-art"><img src="assets/radio-circoloco.jpg" alt="Motorcycle illustration"><span class="pill">BIKE</span></div><div class="car-info"><h3>Dinka Enduro</h3><p data-fa="موتورسیکلت آفرود معرفی‌شده در تصاویر رسمی نسخه ویژه." data-en="An off-road motorcycle shown in official special-edition materials.">موتورسیکلت آفرود معرفی‌شده در تصاویر رسمی نسخه ویژه.</p><div class="car-meta"><span class="pill">DINKA</span><span class="pill" data-fa="آفرود" data-en="OFF-ROAD">آفرود</span></div></div></article><article class="glass car"><div class="car-art"><img src="assets/radio-flash-fm.jpg" alt="Speedboat illustration"><span class="pill">WATER</span></div><div class="car-info"><h3>Shitzu Squalo</h3><p data-fa="قایق تندرو نام‌برده‌شده در محتوای رسمی نسخه Ultimate Edition." data-en="A speedboat named in the official Ultimate Edition content.">قایق تندرو نام‌برده‌شده در محتوای رسمی نسخه Ultimate Edition.</p><div class="car-meta"><span class="pill">SHITZU</span><span class="pill" data-fa="قایق" data-en="BOAT">قایق</span></div></div></article></div><div class="note" data-fa="تصاویر گاراژ در این نسخه تصویرسازی تماتیک هستند، نه عکس واقعی همان مدل‌ها. نام مدل‌ها از محتوای رسمی Rockstar گرفته شده است. برای نسخه بعدی می‌توانیم هر کارت را با اسکرین‌شات رسمی همان وسیله جایگزین کنیم." data-en="Garage artwork is thematic illustration, not an exact screenshot of each model. Vehicle names are taken from Rockstar's official materials. We can replace each card with the matching official screenshot in the next pass.">تصاویر گاراژ در این نسخه تصویرسازی تماتیک هستند، نه عکس واقعی همان مدل‌ها. نام مدل‌ها از محتوای رسمی Rockstar گرفته شده است. برای نسخه بعدی می‌توانیم هر کارت را با اسکرین‌شات رسمی همان وسیله جایگزین کنیم.</div></section>
+<section id="radio"><div class="head"><div><div class="eyebrow">VICE CITY FREQUENCIES</div><h2 data-fa="رادیوی ماشین" data-en="IN-CAR RADIO">رادیوی ماشین</h2></div><p data-fa="انتخاب‌گر ایستگاه با الهام از منوی داخل بازی؛ کانال VCRR به‌صورت پیش‌فرض انتخاب شده است. تصویر هر کانال مستقل است و آهنگ‌ها مستقیماً از پوشه همان کانال خوانده می‌شوند." data-en="An in-game-inspired station selector. VCRR is selected by default. Each station has its own artwork and tracks are read directly from its folder.">انتخاب‌گر ایستگاه با الهام از منوی داخل بازی؛ کانال VCRR به‌صورت پیش‌فرض انتخاب شده است. تصویر هر کانال مستقل است و آهنگ‌ها مستقیماً از پوشه همان کانال خوانده می‌شوند.</p></div>
+<div class="glass radio-shell">
+  <div class="radio-main">
+    <div class="radio-selector">
+      <button class="station-arrow" id="stationPrev" aria-label="Previous station">‹</button>
+      <div class="stations" id="stations" aria-label="Radio stations"></div>
+      <button class="station-arrow" id="stationNext" aria-label="Next station">›</button>
+    </div>
+    <div class="radio-meta">
+      <div class="radio-logo">VICE CITY RADIO</div>
+      <div class="radio-title" id="stationTitle">VCRR</div>
+      <div class="radio-genre" id="stationGenre">MODERN HIP-HOP / RAP</div>
+      <div class="nowplaying"><span id="trackName">آماده پخش</span><small id="trackArtist">VCRR · SELECT PLAY</small></div>
+    </div>
+    <div class="radio-progress">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek track">
+      <span id="duration">0:00</span>
+    </div>
+    <div class="radio-bottom">
+      <button class="radio-control" id="repeatTrack" aria-label="Repeat track" title="Repeat">⟲</button>
+      <button class="radio-control" id="prevTrack" aria-label="Previous track" title="Previous track">|◀</button>
+      <button class="radio-control play" id="playPause" aria-label="Play or pause">▶</button>
+      <button class="radio-control" id="nextTrack" aria-label="Next track" title="Next track">▶|</button>
+      <div class="volume-control"><span id="volumeIcon">🔊</span><input id="volume" type="range" min="0" max="100" value="75" aria-label="Volume"><span id="volumeValue" style="font:10px Arial;min-width:28px">75%</span></div>
+    </div>
+    <div class="station-guide" data-fa="فهرست رادیو: ۲۰ ایستگاه موسیقی اصلی + یک ایستگاه موسیقی قابل بازشدن (The Vault Radio)؛ دو ایستگاه گفت‌وگومحور The Wipe و WKTT نیز جداگانه در فهرست آمده‌اند. برای هر کانال، تصویر مربعی و فایل‌های صوتی را در پوشه هم‌نام خودش قرار بده." data-en="Radio directory: 20 main music stations + one unlockable music station (The Vault Radio); the two talk stations, The Wipe and WKTT, are also listed separately. Add each square logo and audio files to its matching folder.">فهرست رادیو: ۲۰ ایستگاه موسیقی اصلی + یک ایستگاه موسیقی قابل بازشدن (The Vault Radio)؛ دو ایستگاه گفت‌وگومحور The Wipe و WKTT نیز جداگانه در فهرست آمده‌اند. برای هر کانال، تصویر مربعی و فایل‌های صوتی را در پوشه هم‌نام خودش قرار بده.</div>
+    <div class="playlist"><h4>NOW PLAYING / TRACKLIST</h4><div class="tracklist" id="trackList"></div></div>
+    <div class="audio-note" data-fa="فایل‌های MP3 را در پوشه کانال مربوطه داخل assets/music قرار بده. فهرست آهنگ‌ها از مخزن عمومی GitHub خوانده می‌شود؛ بعد از افزودن فایل، صفحه را تازه‌سازی کن. برای شروع پخش، یک بار Play را بزن." data-en="Put MP3 files in the matching folder under assets/music. Tracks are discovered from the public GitHub repository; refresh after adding files. Press Play once to begin playback.">فایل‌های MP3 را در پوشه کانال مربوطه داخل assets/music قرار بده. فهرست آهنگ‌ها از مخزن عمومی GitHub خوانده می‌شود؛ بعد از افزودن فایل، صفحه را تازه‌سازی کن. برای شروع پخش، یک بار Play را بزن.</div>
+  </div>
+</div></section>
+<div class="note" data-fa="این یک پروژه هواداری غیررسمی است و به Rockstar Games وابستگی ندارد. تصاویر رسمی در صورت نمایش از دامنه Rockstar بارگذاری می‌شوند. برای انتشار عمومی، شرایط استفاده و حقوق مالکیت تصاویر و موسیقی را رعایت کن." data-en="This is an unofficial fan project and is not affiliated with Rockstar Games. Official artwork, when displayed, is loaded from Rockstar's domain. Respect image and music rights when publishing.">این یک پروژه هواداری غیررسمی است و به Rockstar Games وابستگی ندارد. تصاویر رسمی در صورت نمایش از دامنه Rockstar بارگذاری می‌شوند. برای انتشار عمومی، شرایط استفاده و حقوق مالکیت تصاویر و موسیقی را رعایت کن.</div>
+</main><footer><div class="footmark">GTA VI</div><div data-fa="پایگاه طرفداری GTA VI · ساخته‌شده با HTML، CSS و JavaScript" data-en="GTA VI fan database · Built with HTML, CSS and JavaScript">پایگاه طرفداری GTA VI · ساخته‌شده با HTML، CSS و JavaScript</div><div class="creator-credit"><span data-fa="طراحی و توسعه: " data-en="Created by: ">طراحی و توسعه: </span><strong>NIMANEOVA / NEOVA</strong><span> · </span><a href="https://instagram.com/nimaneova" target="_blank" rel="noopener">@nimaneova</a></div><div style="margin-top:8px;font-size:10px;color:#aaa">© 2026 NIMANEOVA / NEOVA — کد، طراحی رابط و ساختار اختصاصی این وب‌سایت. GTA VI و دارایی‌های وابسته متعلق به صاحبان حقوق مربوطه هستند.</div><div style="margin-top:7px">Unofficial fan project · Not affiliated with Rockstar Games</div></footer>
 <script>
-const stations=[
-{id:'cocoteo',name:'COCOTEO FM',freq:'99.1',genre:'LATIN / REGGAETON',hosts:'EL MARTILLO & LA GATA',desc:'The sound of the coast. Latin rhythms for the Leonida nights.',color:'#f0529b',accent:'#532344'},
-{id:'backcountry',name:'BACK COUNTRY RADIO',freq:'101.7',genre:'COUNTRY',hosts:'MW & DELTA DAWNE',desc:'Dusty roads, open skies and country sounds.',color:'#e4ae63',accent:'#49351f'},
-{id:'afrobank',name:'AFROBANK FM',freq:'103.5',genre:'AMAPIANO / AFRO',hosts:'BURNA & PALMSY',desc:'Deep grooves and late-night dance energy.',color:'#e8c85b',accent:'#46401c'},
-{id:'chamber',name:'THE CHAMBER 106.6',freq:'106.6',genre:'METAL',hosts:'KERRY & TOM',desc:'Heavy sounds for the darker side of Vice City.',color:'#9b9be9',accent:'#29294a'},
-{id:'flash',name:'FLASH FM',freq:'FM 98.5',genre:'POP',hosts:'ROBYN & ALEX',desc:'Bright hooks and high-energy pop.',color:'#5ad8d0',accent:'#173c43'},
-{id:'dirtysouth',name:'DIRTY SOUTH CLASSICS',freq:'107.9',genre:'SOUTHERN RAP / HIP-HOP',hosts:'TRICK & TRINA',desc:'Southern classics and unmistakable bass.',color:'#e58a54',accent:'#48291e'}];
-let stationIndex=0,tracks=[],current=0,playing=false,audio=new Audio(),urls=[];const $=id=>document.getElementById(id);const fmt=s=>{if(!isFinite(s))return'0:00';return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')};
-function renderStations(){ $('stations').innerHTML=stations.map((s,i)=>`<button class="station ${i===stationIndex?'active':''}" data-i="${i}" style="--c:${s.color}"><span class="num">0${i+1}</span><span class="sig">${s.name.split(' ').map(x=>x[0]).slice(0,2).join('')}</span><span><span class="stname">${s.name}</span><span class="genre">${s.genre}</span></span></button>`).join('');document.querySelectorAll('.station').forEach(b=>b.onclick=()=>selectStation(+b.dataset.i));}
-function selectStation(i){stationIndex=i;let s=stations[i];$('freqLabel').textContent='CURRENT FREQUENCY / '+s.freq;$('stationName').textContent=s.name;$('desc').textContent=s.desc;$('genre').textContent=s.genre;$('hosts').textContent='HOSTED BY '+s.hosts;$('frequency').innerHTML=s.freq+'<small> FM</small>';$('banner').style.background=`linear-gradient(105deg,${s.accent},#161c2b 65%,#122b32)`;$('artlogo').textContent=s.name.split(' ').map(x=>x[0]).slice(0,2).join('');renderStations();}
-function renderList(){ $('count').textContent=tracks.length+' TRACKS';$('tracklist').innerHTML=tracks.length?tracks.map((t,i)=>`<div class="trackrow ${i===current?'active':''}" data-i="${i}"><span class="idx">${String(i+1).padStart(2,'0')}</span><span class="meta"><b>${esc(t.name)}</b><small>${esc(t.artist||'Local audio file')}</small></span>${i===current&&playing?'<span class="playing">PLAYING</span>':'<span class="num">▶</span>'}</div>`).join(''):'<div class="empty">No tracks loaded yet. Use “Load your music” to add audio files you own or are licensed to play.</div>';document.querySelectorAll('.trackrow').forEach(el=>el.onclick=()=>playIndex(+el.dataset.i));}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function update(){let t=tracks[current];$('title').textContent=t?t.name:'No track loaded';$('artist').textContent=t?(t.artist||'Local audio file'):'Add audio files you are licensed to use.';$('play').textContent=playing?'Ⅱ':'▶';$('status').textContent=playing?'PLAYING':'LOCAL AUDIO DECK';$('elapsed').textContent=fmt(audio.currentTime);$('duration').textContent=fmt(audio.duration);$('seek').value=audio.duration?audio.currentTime/audio.duration*1000:0;renderList();}
-function playIndex(i){if(!tracks.length)return;current=(i+tracks.length)%tracks.length;audio.src=tracks[current].url;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()});}
-$('files').onchange=e=>{[...e.target.files].forEach(f=>{let url=URL.createObjectURL(f);urls.push(url);tracks.push({name:f.name.replace(/\.[^.]+$/,''),artist:'Your local library',url});});if(tracks.length&&tracks.length===[...e.target.files].length)playIndex(0);else renderList();e.target.value='';};
-$('play').onclick=()=>{if(!tracks.length){$('files').click();return}if(playing){audio.pause();playing=false;update()}else{audio.play().then(()=>{playing=true;update()}).catch(()=>{});}};$('next').onclick=()=>playIndex(current+1);$('prev').onclick=()=>playIndex(current-1);$('seek').oninput=e=>{if(audio.duration)audio.currentTime=audio.duration*(+e.target.value/1000)};audio.ontimeupdate=()=>{$('elapsed').textContent=fmt(audio.currentTime);$('duration').textContent=fmt(audio.duration);if(audio.duration)$('seek').value=audio.currentTime/audio.duration*1000};audio.onended=()=>playIndex(current+1);audio.onplay=()=>{playing=true;update()};audio.onpause=()=>{playing=false;update()};selectStation(0);renderList();
+// Intro
+const intro=document.getElementById('intro');const closeIntro=()=>intro.classList.add('hide');document.getElementById('skipIntro').addEventListener('click',closeIntro);setTimeout(closeIntro,3400);
+// Language: Persian is always the default.
+const lang=document.getElementById('language');function setLang(v){document.documentElement.lang=v;document.documentElement.dir=v==='fa'?'rtl':'ltr';document.querySelectorAll('[data-fa]').forEach(e=>e.textContent=e.dataset[v]||e.dataset.fa);document.querySelectorAll('[data-placeholder-fa]').forEach(e=>e.placeholder=e.dataset['placeholder'+(v==='fa'?'Fa':'En')]);lang.value=v;}lang.addEventListener('change',()=>setLang(lang.value));setLang('fa');
+// Map area directory; official map image is used as the visual reference. No unverified pins are fabricated.
+const areas=[
+ {name:'Vice City',fa:'وایس سیتی',type:'METROPOLIS',desc:'مرکز شهری ساحلی؛ محله‌های متراکم، ساحل، سرگرمی و زندگی شبانه.',en:'A coastal metropolis with dense neighborhoods, beaches, entertainment and nightlife.'},
+ {name:'Leonida Keys',fa:'لئونیدا کیز',type:'ISLANDS',desc:'زنجیره‌ای از جزیره‌ها و مسیرهای ساحلی در جنوب ایالت.',en:'A chain of islands and coastal routes in the south of the state.'},
+ {name:'Grassrivers',fa:'گراس‌ریورز',type:'WETLANDS',desc:'ناحیه‌ای از تالاب‌ها و طبیعت گرمسیری.',en:'A region of wetlands and tropical wilderness.'},
+ {name:'Port Gellhorn',fa:'پورت گِل‌هورن',type:'COASTAL TOWN',desc:'شهر ساحلی با حال‌وهوایی متفاوت از مرکز وایس سیتی.',en:'A coastal town with a different atmosphere from central Vice City.'},
+ {name:'Ambrosia',fa:'امبروزیا',type:'INDUSTRIAL AREA',desc:'منطقه‌ای با فضای صنعتی و اجتماعات محلی.',en:'An area with an industrial atmosphere and local communities.'},
+ {name:'Mount Kalaga National Park',fa:'پارک ملی کوه کلاگا',type:'NATIONAL PARK',desc:'منطقه طبیعی و کوهستانی برای گشت‌وگذار خارج از شهر.',en:'A natural, mountainous area to explore outside the city.'}
+];let selectedArea=0;const mapList=document.getElementById('mapList'),mapDetail=document.getElementById('mapDetail');function renderAreas(){const q=document.getElementById('mapSearch').value.toLowerCase();mapList.innerHTML='';areas.forEach((a,i)=>{if(!(a.name+' '+a.fa+' '+a.type).toLowerCase().includes(q))return;const b=document.createElement('button');b.className='map-item'+(selectedArea===i?' active':'');b.innerHTML=`<b>${document.documentElement.lang==='fa'?a.fa:a.name}</b><small>${a.type}</small>`;b.onclick=()=>{selectedArea=i;renderAreas()};mapList.appendChild(b)});const a=areas[selectedArea];mapDetail.textContent=(document.documentElement.lang==='fa'?a.desc:a.en)}document.getElementById('mapSearch').addEventListener('input',renderAreas);lang.addEventListener('change',renderAreas);renderAreas();
+// RADIO ENGINE — reads MP3 files automatically from each station folder in the public GitHub repo.
+const GITHUB_OWNER='NIMANEOVA';
+const GITHUB_REPO='GTA';
+const MUSIC_ROOT='assets/music';
+const stationData=[
+ // 20 main music stations + The Vault Radio (unlockable)
+ {id:'afrobank-fm',name:'AFROBANK FM',genre:'AFROBEATS / AMAPIANO',image:'assets/radio/afrobank-fm.jpg'},
+ {id:'back-country-radio',name:'BACK COUNTRY RADIO',genre:'COUNTRY',image:'assets/radio/back-country-radio.jpg'},
+ {id:'circoloco-records-radio',name:'CIRCOLOCO RECORDS RADIO',genre:'HOUSE / TECHNO',image:'assets/radio/circoloco-records-radio.jpg'},
+ {id:'cocoteo-fm',name:'COCOTEO FM',genre:'LATIN / REGGAETON',image:'assets/radio/cocoteo-fm.jpg'},
+ {id:'dirty-south-classics',name:'DIRTY SOUTH CLASSICS',genre:'SOUTHERN HIP-HOP',image:'assets/radio/dirty-south-classics.jpg'},
+ {id:'emotion-98-3',name:'EMOTION 98.3',genre:'SOFT ROCK / BALLADS',image:'assets/radio/emotion-98-3.jpg'},
+ {id:'flash-fm',name:'FLASH FM',genre:'POP / DANCE',image:'assets/radio/flash-fm.jpg'},
+ {id:'gloriana-blues-radio',name:'GLORIANA BLUES RADIO',genre:'BLUES',image:'assets/radio/gloriana-blues-radio.jpg'},
+ {id:'honey-fm',name:'HONEY FM',genre:'R&B / SOUL',image:'assets/radio/honey-fm.jpg'},
+ {id:'kaleidoscope-fm',name:'KALEIDOSCOPE FM',genre:'INTERNATIONAL POP',image:'assets/radio/kaleidoscope-fm.jpg'},
+ {id:'leonida-jazz-radio',name:'LEONIDA JAZZ RADIO',genre:'JAZZ / FUSION',image:'assets/radio/leonida-jazz-radio.jpg'},
+ {id:'radio-la-ola',name:'RADIO LA OLA',genre:'SALSA / LATIN',image:'assets/radio/radio-la-ola.jpg'},
+ {id:'radio-on-u',name:'RADIO ON-U',genre:'REGGAE / DUB',image:'assets/radio/radio-on-u.jpg'},
+ {id:'stockyard-fm',name:'STOCKYARD FM',genre:'INDIE DANCE / ELECTRONIC',image:'assets/radio/stockyard-fm.jpg'},
+ {id:'symphony-fm',name:'SYMPHONY FM',genre:'CLASSICAL',image:'assets/radio/symphony-fm.jpg'},
+ {id:'the-chamber-106-6',name:'THE CHAMBER 106.6',genre:'METAL',image:'assets/radio/the-chamber-106-6.jpg'},
+ {id:'vcrr',name:'VCRR',genre:'VICE CITY RAP RADIO / HIP-HOP',image:'assets/radio/vcrr.jpg'},
+ {id:'vice-city-fm',name:'VICE CITY FM',genre:'1980S POP / NEW WAVE',image:'assets/radio/vice-city-fm.jpg'},
+ {id:'v-rock',name:'V-ROCK',genre:'CLASSIC ROCK',image:'assets/radio/v-rock.jpg'},
+ {id:'worldwide-fm',name:'WORLDWIDE FM',genre:'JAZZ / SOUL / HOUSE',image:'assets/radio/worldwide-fm.jpg'},
+ {id:'the-vault-radio',name:'THE VAULT RADIO',genre:'UNLOCKABLE / DANCE',image:'assets/radio/the-vault-radio.jpg'},
+ // Talk radio stations are listed separately from music stations.
+ {id:'the-wipe',name:'THE WIPE',genre:'TALK RADIO',image:'assets/radio/the-wipe.jpg'},
+ {id:'wktt',name:'WKTT',genre:'TALK RADIO',image:'assets/radio/wktt.jpg'}
+];
+const $=id=>document.getElementById(id);
+const fmt=n=>{if(!Number.isFinite(n)||n<0)return'0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')};
+const stations=stationData.map(s=>({...s,tracks:[],player:new Audio(),trackIndex:0,loaded:false,repeat:false}));
+stations.forEach(s=>{s.player.preload='metadata';s.player.volume=.75;});
+let activeStation=stationData.findIndex(s=>s.id==='vcrr'),hasInteracted=false,isDragging=false,dragStartX=0,dragScroll=0;
+const stationStrip=$('stations');
+function parseTrackName(filename){
+ const clean=decodeURIComponent(filename).replace(/\.mp3$/i,'').replace(/[_]+/g,' ').trim();
+ const bits=clean.split(/\s+-\s+/);
+ return {title:bits[0]||clean,artist:bits.slice(1).join(' - ')||'Unknown Artist',file:filename};
+}
+function rawTrackUrl(folder,file){
+ return `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${MUSIC_ROOT}/${folder}/${encodeURIComponent(file).replace(/%2F/g,'/')}`;
+}
+async function loadStationTracks(station){
+ if(station.loaded)return;
+ station.loaded=true;
+ const list=$('trackList');
+ if(station===stations[activeStation])list.innerHTML='<div class="track"><span>Loading tracks…</span></div>';
+ const api=`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${MUSIC_ROOT}/${station.id}?ref=main`;
+ try{
+   const response=await fetch(api,{headers:{'Accept':'application/vnd.github+json'}});
+   if(!response.ok)throw new Error(`GitHub API ${response.status}`);
+   const files=await response.json();
+   station.tracks=files.filter(f=>f.type==='file'&&/\.mp3$/i.test(f.name)).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true})).map(f=>({...parseTrackName(f.name),url:f.download_url||rawTrackUrl(station.id,f.name)}));
+   if(station.tracks.length){
+     station.player.src=station.tracks[Math.min(station.trackIndex,station.tracks.length-1)].url;
+     station.player.load();
+   }
+ }catch(err){
+   console.warn('Could not read station folder:',station.id,err);
+   station.tracks=[];
+ }
+ if(station===stations[activeStation])renderActiveStation();
+}
+function centerActiveStation(behavior='smooth'){
+ const el=stationStrip.querySelector(`[data-index=\"${activeStation}\"]`);if(!el)return;
+ const left=stationStrip.scrollLeft+el.getBoundingClientRect().left-stationStrip.getBoundingClientRect().left-(stationStrip.clientWidth-el.offsetWidth)/2;stationStrip.scrollTo({left:Math.max(0,left),behavior});
+}
+function renderStations(){
+ stationStrip.innerHTML='';
+ stations.forEach((s,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='station'+(i===activeStation?' active':'');b.dataset.index=i;
+  const img=document.createElement('img');img.src=s.image;img.alt=s.name;img.onerror=()=>{img.style.opacity='.15';};
+  const label=document.createElement('b');label.textContent=s.name;
+  b.append(img,label);b.addEventListener('click',()=>switchStation(i));stationStrip.appendChild(b);
+ });
+ requestAnimationFrame(()=>centerActiveStation('auto'));
+}
+function renderActiveStation(){
+ const s=stations[activeStation],track=s.tracks[s.trackIndex];
+ $('stationTitle').textContent=s.name;$('stationGenre').textContent=s.genre;
+ $('trackName').textContent=track?track.title:'No tracks found';
+ $('trackArtist').textContent=track?track.artist:(s.loaded?'ADD MP3 FILES TO THIS CHANNEL':'LOADING STATION…');
+ $('trackList').innerHTML='';
+ if(!s.tracks.length){
+  const empty=document.createElement('div');empty.className='track';empty.textContent=s.loaded?'No MP3 files found in this station folder.':'Loading tracks…';$('trackList').appendChild(empty);
+ }else{
+  s.tracks.forEach((t,i)=>{
+   const row=document.createElement('button');row.type='button';row.className='track'+(i===s.trackIndex?' active':'');
+   const name=document.createElement('span');name.textContent=String(i+1).padStart(2,'0')+' · '+t.title;
+   const artist=document.createElement('small');artist.textContent=t.artist;
+   row.append(name,artist);row.addEventListener('click',()=>selectTrack(i,true));$('trackList').appendChild(row);
+  });
+ }
+ $('playPause').textContent=s.player.paused?'▶':'Ⅱ';
+ $('repeatTrack').classList.toggle('active',s.repeat);
+ $('seek').value=s.player.duration?Math.round(s.player.currentTime/s.player.duration*1000):0;
+ $('currentTime').textContent=fmt(s.player.currentTime);$('duration').textContent=fmt(s.player.duration);
+ document.querySelectorAll('.station').forEach((el,i)=>el.classList.toggle('active',i===activeStation));
+}
+function switchStation(i){
+ if(i<0||i>=stations.length||i===activeStation)return;
+ const old=stations[activeStation];const wasPlaying=!old.player.paused;
+ old.player.pause();activeStation=i;renderStations();renderActiveStation();
+ centerActiveStation('smooth');
+ loadStationTracks(stations[i]).then(()=>{
+  const s=stations[activeStation];
+  if(wasPlaying&&s.tracks.length){hasInteracted=true;if(!s.player.src)s.player.src=s.tracks[s.trackIndex].url;s.player.play().then(renderActiveStation).catch(()=>{});}
+ });
+}
+function selectTrack(i,autoplay){
+ const s=stations[activeStation];if(!s.tracks.length)return;
+ s.trackIndex=(i+s.tracks.length)%s.tracks.length;s.player.src=s.tracks[s.trackIndex].url;s.player.load();renderActiveStation();
+ if(autoplay){hasInteracted=true;s.player.play().then(renderActiveStation).catch(()=>{$('trackArtist').textContent='PLAYBACK BLOCKED OR FILE UNAVAILABLE';});}
+}
+function stepTrack(delta){
+ const s=stations[activeStation];if(!s.tracks.length)return;
+ selectTrack((s.trackIndex+delta+s.tracks.length)%s.tracks.length,true);
+}
+$('stationPrev').addEventListener('click',()=>switchStation((activeStation-1+stations.length)%stations.length));
+$('stationNext').addEventListener('click',()=>switchStation((activeStation+1)%stations.length));
+$('prevTrack').addEventListener('click',()=>stepTrack(-1));
+$('nextTrack').addEventListener('click',()=>stepTrack(1));
+$('playPause').addEventListener('click',async()=>{
+ const s=stations[activeStation];hasInteracted=true;
+ if(s.player.paused){
+  if(!s.tracks.length)await loadStationTracks(s);
+  if(s.tracks.length){if(!s.player.src)s.player.src=s.tracks[s.trackIndex].url;s.player.play().then(renderActiveStation).catch(()=>{$('trackArtist').textContent='FILE UNAVAILABLE — CHECK MP3 PATH';});}
+ }else{s.player.pause();renderActiveStation();}
+});
+$('repeatTrack').addEventListener('click',()=>{const s=stations[activeStation];s.repeat=!s.repeat;s.player.loop=s.repeat;$('repeatTrack').classList.toggle('active',s.repeat);});
+$('volume').addEventListener('input',e=>{
+ const v=Number(e.target.value)/100;stations.forEach(s=>s.player.volume=v);
+ $('volumeValue').textContent=e.target.value+'%';$('volumeIcon').textContent=v===0?'🔇':v<.45?'🔉':'🔊';
+});
+$('seek').addEventListener('input',e=>{
+ const p=stations[activeStation].player;if(Number.isFinite(p.duration)&&p.duration>0)p.currentTime=p.duration*Number(e.target.value)/1000;
+});
+stations.forEach((s,i)=>{
+ s.player.addEventListener('timeupdate',()=>{if(i!==activeStation)return;$('seek').value=s.player.duration?Math.round(s.player.currentTime/s.player.duration*1000):0;$('currentTime').textContent=fmt(s.player.currentTime);$('duration').textContent=fmt(s.player.duration);});
+ s.player.addEventListener('loadedmetadata',()=>{if(i===activeStation)$('duration').textContent=fmt(s.player.duration);});
+ s.player.addEventListener('play',()=>{if(i===activeStation)$('playPause').textContent='Ⅱ';});
+ s.player.addEventListener('pause',()=>{if(i===activeStation)$('playPause').textContent='▶';});
+ s.player.addEventListener('ended',()=>{if(i!==activeStation)return;if(s.repeat)return;stepTrack(1);});
+});
+stationStrip.addEventListener('pointerdown',e=>{isDragging=true;dragStartX=e.clientX;dragScroll=stationStrip.scrollLeft;stationStrip.classList.add('dragging');});
+window.addEventListener('pointermove',e=>{if(!isDragging)return;stationStrip.scrollLeft=dragScroll-(e.clientX-dragStartX);});
+window.addEventListener('pointerup',()=>{isDragging=false;stationStrip.classList.remove('dragging');});
+stationStrip.addEventListener('touchstart',e=>{dragStartX=e.touches[0].clientX;dragScroll=stationStrip.scrollLeft;},{passive:true});
+stationStrip.addEventListener('touchmove',e=>{stationStrip.scrollLeft=dragScroll-(e.touches[0].clientX-dragStartX);},{passive:true});
+renderStations();renderActiveStation();loadStationTracks(stations[activeStation]);
 </script></body></html>
