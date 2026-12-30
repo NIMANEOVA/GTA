@@ -59,6 +59,13 @@ footer{border-top:1px solid var(--line);margin-top:45px;padding:30px 20px;text-a
 @media(max-width:900px){.navwrap{flex-wrap:wrap;gap:12px}.nav{order:3;flex-basis:100%;padding:4px 0}.lang{margin-inline-start:auto}.hero-art{inset:60px 28% 30px 0;opacity:.55}.radio-shell{grid-template-columns:1fr}.map-layout{grid-template-columns:1fr}.map-side{order:2}.map-poster{min-height:280px}.people{grid-column:span 12}}
 @media(max-width:600px){.hero{min-height:440px}.hero-neon-title{font-size:clamp(72px,19vw,125px)}.hero-creator{letter-spacing:.18em;margin-top:18px}main{padding:0 14px}.navwrap{padding:10px 14px}.hero{min-height:590px;padding:60px 0}.hero-art{inset:130px 0 0 0;opacity:.25;mask-image:linear-gradient(180deg,transparent,#000 25%,#000 80%,transparent)}.hero h1{font-size:48px;letter-spacing:-2px}.hero p{font-size:12px}.head{display:block}.head p{margin-top:10px}.feature,.discovery,.car{grid-column:span 12}.people{grid-template-columns:38% 1fr}.people .bio{padding:15px}.people img{min-height:200px}.radio-shell{padding:10px}.radio-display{min-height:275px}.stations{max-height:none}.map-poster{min-height:220px}.hero-meta{gap:17px}}
 .creator-credit{margin-top:13px;color:var(--muted);font-size:12px}.creator-credit strong{color:#fff;letter-spacing:1px}.creator-credit a{color:var(--pink)}
+
+/* Small LIVE indicator; preserves the approved radio layout. */
+.live-status{display:inline-flex;align-items:center;gap:8px;margin-inline-start:12px;color:#d8ffe3;font:900 10px Arial;letter-spacing:1.5px;vertical-align:middle}
+.live-led{width:8px;height:8px;border-radius:50%;background:#42ff83;box-shadow:0 0 7px #42ff83,0 0 15px #42ff83;display:inline-block;animation:livePulse 1.15s ease-in-out infinite}
+.live-status.offline .live-led{background:#777;box-shadow:none;animation:none}
+@keyframes livePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.78)}}
+
 </style>
 </head>
 <body>
@@ -75,7 +82,7 @@ footer{border-top:1px solid var(--line);margin-top:45px;padding:30px 20px;text-a
       <button class="station-arrow" id="stationNext" aria-label="Next station">›</button>
     </div>
     <div class="radio-meta">
-      <div class="radio-logo">VICE CITY RADIO</div>
+      <div class="radio-logo">VICE CITY RADIO <span class="live-status offline" id="liveStatus"><i class="live-led"></i><span id="liveLabel">PAUSED</span></span></div>
       <div class="radio-title" id="stationTitle">VCRR</div>
       <div class="radio-genre" id="stationGenre">MODERN HIP-HOP / RAP</div>
       <div class="nowplaying"><span id="trackName">آماده پخش</span><small id="trackArtist">VCRR · SELECT PLAY</small></div>
@@ -153,12 +160,12 @@ const stationData=[
 ];
 const $=id=>document.getElementById(id);
 const fmt=n=>{if(!Number.isFinite(n)||n<0)return'0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')};
-const stations=stationData.map(s=>({...s,tracks:[],player:new Audio(),trackIndex:0,loaded:false,repeat:false}));
+const stations=stationData.map(s=>({...s,tracks:[],player:new Audio(),trackIndex:0,loaded:false,loading:null,loadError:'',repeat:false}));
 stations.forEach(s=>{s.player.preload='metadata';s.player.volume=.75;});
 let activeStation=stationData.findIndex(s=>s.id==='vcrr'),hasInteracted=false,isDragging=false,dragStartX=0,dragScroll=0;
 const stationStrip=$('stations');
 function parseTrackName(filename){
- const clean=decodeURIComponent(filename).replace(/\.mp3$/i,'').replace(/[_]+/g,' ').trim();
+ const clean=decodeURIComponent(filename).replace(/\.(mp3|m4a|aac|wav|ogg)$/i,'').replace(/[_]+/g,' ').trim();
  const bits=clean.split(/\s+-\s+/);
  return {title:bits[0]||clean,artist:bits.slice(1).join(' - ')||'Unknown Artist',file:filename};
 }
@@ -166,25 +173,28 @@ function rawTrackUrl(folder,file){
  return `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${MUSIC_ROOT}/${folder}/${encodeURIComponent(file).replace(/%2F/g,'/')}`;
 }
 async function loadStationTracks(station){
- if(station.loaded)return;
- station.loaded=true;
- const list=$('trackList');
- if(station===stations[activeStation])list.innerHTML='<div class="track"><span>Loading tracks…</span></div>';
- const api=`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${MUSIC_ROOT}/${station.id}?ref=main`;
- try{
+ if(station.loaded)return station.tracks;
+ if(station.loading)return station.loading;
+ station.loading=(async()=>{
+  const list=$('trackList');
+  if(station===stations[activeStation])list.innerHTML='<div class="track"><span>Loading audio tracks…</span></div>';
+  const api=`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${MUSIC_ROOT}/${station.id}?ref=main`;
+  try{
    const response=await fetch(api,{headers:{'Accept':'application/vnd.github+json'}});
    if(!response.ok)throw new Error(`GitHub API ${response.status}`);
    const files=await response.json();
-   station.tracks=files.filter(f=>f.type==='file'&&/\.mp3$/i.test(f.name)).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true})).map(f=>({...parseTrackName(f.name),url:f.download_url||rawTrackUrl(station.id,f.name)}));
-   if(station.tracks.length){
-     station.player.src=station.tracks[Math.min(station.trackIndex,station.tracks.length-1)].url;
-     station.player.load();
-   }
- }catch(err){
+   if(!Array.isArray(files))throw new Error('Invalid station folder response');
+   station.tracks=files.filter(f=>f.type==='file'&&/\.(mp3|m4a|aac|wav|ogg)$/i.test(f.name)).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true})).map(f=>({...parseTrackName(f.name),url:f.download_url||rawTrackUrl(station.id,f.name)}));
+   station.loaded=true;station.loadError='';
+   if(station.tracks.length){station.trackIndex=Math.min(station.trackIndex,station.tracks.length-1);station.player.src=station.tracks[station.trackIndex].url;station.player.load();}
+  }catch(err){
    console.warn('Could not read station folder:',station.id,err);
-   station.tracks=[];
- }
- if(station===stations[activeStation])renderActiveStation();
+   station.loaded=false;station.tracks=[];station.loadError=err.message||'Could not load station folder';
+  }finally{station.loading=null;}
+  if(station===stations[activeStation])renderActiveStation();
+  return station.tracks;
+ })();
+ return station.loading;
 }
 function centerStation(index,copy=1,behavior='smooth'){
  const el=stationStrip.querySelector(`[data-index="${index}"][data-copy="${copy}"]`);
@@ -225,14 +235,15 @@ stationStrip.addEventListener('scroll',()=>{
  clearTimeout(stripScrollTimer);
  stripScrollTimer=setTimeout(syncStationFromStrip,90);
 },{passive:true});
+function setLiveState(on){const badge=$('liveStatus');if(!badge)return;badge.classList.toggle('offline',!on);$('liveLabel').textContent=on?'LIVE':'PAUSED';}
 function renderActiveStation(){
  const s=stations[activeStation],track=s.tracks[s.trackIndex];
  $('stationTitle').textContent=s.name;$('stationGenre').textContent=s.genre;
  $('trackName').textContent=track?track.title:'No tracks found';
- $('trackArtist').textContent=track?track.artist:(s.loaded?'ADD MP3 FILES TO THIS CHANNEL':'LOADING STATION…');
+ $('trackArtist').textContent=track?track.artist:(s.loadError||(s.loaded?'ADD .M4A OR .MP3 FILES TO THIS CHANNEL':'LOADING STATION…'));
  $('trackList').innerHTML='';
  if(!s.tracks.length){
-  const empty=document.createElement('div');empty.className='track';empty.textContent=s.loaded?'No MP3 files found in this station folder.':'Loading tracks…';$('trackList').appendChild(empty);
+  const empty=document.createElement('div');empty.className='track';empty.textContent=s.loadError||(s.loaded?'No .m4a or .mp3 files found in this station folder.':'Loading tracks…');$('trackList').appendChild(empty);
  }else{
   s.tracks.forEach((t,i)=>{
    const row=document.createElement('button');row.type='button';row.className='track'+(i===s.trackIndex?' active':'');
@@ -246,6 +257,7 @@ function renderActiveStation(){
  $('seek').value=s.player.duration?Math.round(s.player.currentTime/s.player.duration*1000):0;
  $('currentTime').textContent=fmt(s.player.currentTime);$('duration').textContent=fmt(s.player.duration);
  document.querySelectorAll('.station').forEach(el=>el.classList.toggle('active',Number(el.dataset.index)===activeStation));
+ setLiveState(!s.player.paused);
 }
 function changeStation(i,center=true){
  if(i<0||i>=stations.length)return;
@@ -283,7 +295,7 @@ $('playPause').addEventListener('click',async()=>{
  const s=stations[activeStation];hasInteracted=true;
  if(s.player.paused){
   if(!s.tracks.length)await loadStationTracks(s);
-  if(s.tracks.length){if(!s.player.src)s.player.src=s.tracks[s.trackIndex].url;s.player.play().then(renderActiveStation).catch(()=>{$('trackArtist').textContent='FILE UNAVAILABLE — CHECK MP3 PATH';});}
+  if(s.tracks.length){if(!s.player.src)s.player.src=s.tracks[s.trackIndex].url;s.player.play().then(renderActiveStation).catch(e=>{$('trackArtist').textContent=s.player.error?'AUDIO FILE ERROR — CHECK FORMAT / URL':'Playback blocked. Press Play again.';console.error('Radio play rejected',e);});}
  }else{s.player.pause();renderActiveStation();}
 });
 $('repeatTrack').addEventListener('click',()=>{const s=stations[activeStation];s.repeat=!s.repeat;s.player.loop=s.repeat;$('repeatTrack').classList.toggle('active',s.repeat);});
@@ -297,8 +309,9 @@ $('seek').addEventListener('input',e=>{
 stations.forEach((s,i)=>{
  s.player.addEventListener('timeupdate',()=>{if(i!==activeStation)return;$('seek').value=s.player.duration?Math.round(s.player.currentTime/s.player.duration*1000):0;$('currentTime').textContent=fmt(s.player.currentTime);$('duration').textContent=fmt(s.player.duration);});
  s.player.addEventListener('loadedmetadata',()=>{if(i===activeStation)$('duration').textContent=fmt(s.player.duration);});
- s.player.addEventListener('play',()=>{if(i===activeStation)$('playPause').textContent='Ⅱ';});
- s.player.addEventListener('pause',()=>{if(i===activeStation)$('playPause').textContent='▶';});
+ s.player.addEventListener('play',()=>{if(i===activeStation){$('playPause').textContent='Ⅱ';setLiveState(true);}});
+ s.player.addEventListener('pause',()=>{if(i===activeStation){$('playPause').textContent='▶';setLiveState(false);}});
+ s.player.addEventListener('error',()=>{if(i!==activeStation)return;const code=s.player.error?.code;const messages={2:'Network error while loading audio. Check the GitHub file URL.',3:'Audio decode failed. Make sure the file is a valid M4A/AAC or MP3.',4:'This audio format or URL is not supported by this browser.'};$('trackArtist').textContent=messages[code]||'Audio playback error. Check the file format and URL.';setLiveState(false);console.error('Radio media error',code,s.player.currentSrc,s.player.error);});
  s.player.addEventListener('ended',()=>{if(i!==activeStation)return;if(s.repeat)return;stepTrack(1);});
 });
 stationStrip.addEventListener('pointerdown',e=>{
